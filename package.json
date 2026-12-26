@@ -1,24 +1,25 @@
 {
   "name": "coding-agent",
-  "module": "./src/index.ts",
   "type": "module",
   "private": true,
   "bin": {
-    "mycc": "./bin/mycc.js"
+    "mycc": "./dist/cli.js"
   },
-
   "scripts": {
-    "typecheck": "bun check"
+    "dev": "bun --hot src/cli.tsx",
+    "build": "bun build src/cli.tsx --outdir dist --target bun --packages external",
+    "start": "bun dist/cli.js",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.131.0",
-    "dotenv": "^18.0.5",
-    "openai": "^7.25.0"
+    "@anthropic-ai/sdk": "^1.25.0",
+    "ink": "^8.0.0",
+    "ink-text-input": "^6.0.0",
+    "react": "^19.3.1"
   },
   "devDependencies": {
-    "@types/bun": "latest"
-  },
-  "peerDependencies": {
-    "typescript": "^7"
+    "@types/bun": "^1.5.0",
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
   }
 }
