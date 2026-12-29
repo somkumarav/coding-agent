@@ -1,4 +1,4 @@
-import type { Provider } from "../../types";
+import type { Provider } from "../types";
 import { createAnthropic } from "./anthropic";
 
 export const providers: Record<string, () => Provider> = {

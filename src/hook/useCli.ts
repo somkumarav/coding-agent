@@ -1,5 +1,5 @@
 import { useState } from "react";
-import type { Message } from "../types";
+import type { Message } from "../core/types";
 import { getProvider } from "../core/provider";
 
 export const useCli = () => {

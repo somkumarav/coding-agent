@@ -1,5 +1,5 @@
 import { Box, Text } from "ink";
-import type { Message } from "../../types";
+import type { Message } from "../../core/types";
 
 type MessageBox = {
   messages: Message[];
